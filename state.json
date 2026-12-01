@@ -82,6 +82,19 @@
       ],
       "status": "Ungated"
     },
+    "96735c821d6e70a4": {
+      "kind": "closed",
+      "milepost": "375.7",
+      "notes": "Road Maintenance",
+      "place": "Ox Creek/Elk Mountain Access Road",
+      "ranges": [
+        [
+          375.7,
+          375.7
+        ]
+      ],
+      "status": "Closed"
+    },
     "98ff594bebde7ab0": {
       "kind": "closed",
       "milepost": "411.9 \u2013 418.7",
