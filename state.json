@@ -78,19 +78,6 @@
       ],
       "status": "Closed"
     },
-    "4d137f4dd2ff52d3": {
-      "kind": "closed",
-      "milepost": "423.2 \u2013 443",
-      "notes": "Weather Closure",
-      "place": "Beech Gap (NC Route 215) to Balsam Gap (US Route 23/74)",
-      "ranges": [
-        [
-          423.2,
-          443.0
-        ]
-      ],
-      "status": "Closed"
-    },
     "86d8ca2ceeed5da8": {
       "kind": "restricted",
       "milepost": "342.1 \u2013 344.2",
@@ -124,7 +111,7 @@
     "98ff594bebde7ab0": {
       "kind": "closed",
       "milepost": "411.9 \u2013 418.7",
-      "notes": "Weather Closure",
+      "notes": "Maintenance Closure",
       "place": "US Route 276 to North of Graveyard Fields Overlook",
       "ranges": [
         [
@@ -176,7 +163,7 @@
     "cfabda705aa5049c": {
       "kind": "closed",
       "milepost": "420.2 \u2013 423.2",
-      "notes": "Weather Closure",
+      "notes": "Maintenance Closure",
       "place": "USFS Road 816 (Black Balsam) to Beech Gap (NC Route 215)",
       "ranges": [
         [
@@ -199,23 +186,10 @@
       ],
       "status": "Closed"
     },
-    "ecdf899dfbd50bcd": {
-      "kind": "closed",
-      "milepost": "443 \u2013 455.7",
-      "notes": "Weather Closure",
-      "place": "Balsam Gap (US Route 23/74) to Soco Gap (US Route 19)",
-      "ranges": [
-        [
-          443.0,
-          455.7
-        ]
-      ],
-      "status": "Closed"
-    },
     "ffed4356708442e9": {
       "kind": "closed",
       "milepost": "418.7 \u2013 420.2",
-      "notes": "Weather Closure",
+      "notes": "Maintenance Closure",
       "place": "North of Graveyard Fields Overlook to USFS Road 816 (Black Balsam)",
       "ranges": [
         [
