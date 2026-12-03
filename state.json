@@ -95,19 +95,6 @@
       ],
       "status": "Ungated"
     },
-    "96735c821d6e70a4": {
-      "kind": "closed",
-      "milepost": "375.7",
-      "notes": "Road Maintenance",
-      "place": "Ox Creek/Elk Mountain Access Road",
-      "ranges": [
-        [
-          375.7,
-          375.7
-        ]
-      ],
-      "status": "Closed"
-    },
     "98ff594bebde7ab0": {
       "kind": "closed",
       "milepost": "411.9 \u2013 418.7",
@@ -169,19 +156,6 @@
         [
           420.2,
           423.2
-        ]
-      ],
-      "status": "Closed"
-    },
-    "de8db5f8df4f906c": {
-      "kind": "closed",
-      "milepost": "344.2 \u2013 355.3",
-      "notes": "Weather Closure",
-      "place": "NC Highway 80 to Mount Mitchell State Park",
-      "ranges": [
-        [
-          344.2,
-          355.3
         ]
       ],
       "status": "Closed"
