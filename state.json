@@ -52,6 +52,19 @@
       ],
       "status": "Closed"
     },
+    "277bd8d952534c60": {
+      "kind": "closed",
+      "milepost": "367.6 \u2013 375.7",
+      "notes": "Weather closure",
+      "place": "North of Craggy Gardens Picnic Area to Bull Gap (North of Elk Mountain/Ox Creek Road)",
+      "ranges": [
+        [
+          367.6,
+          375.7
+        ]
+      ],
+      "status": "Closed"
+    },
     "2cc173a0717e938b": {
       "kind": "closed",
       "milepost": "364.5 \u2013 367.6",
