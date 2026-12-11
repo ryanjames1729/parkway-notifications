@@ -1,5 +1,18 @@
 {
   "notices": {
+    "0053d89d6473d0ad": {
+      "kind": "closed",
+      "milepost": "402.7 \u2013 405.5",
+      "notes": "Weather closure",
+      "place": "Stoney Bald to NC Highway 151 Access Road",
+      "ranges": [
+        [
+          402.7,
+          405.5
+        ]
+      ],
+      "status": "Closed"
+    },
     "0c85c414c91f446a": {
       "kind": "closed",
       "milepost": "405.5 \u2013 408.8",
@@ -91,6 +104,19 @@
       ],
       "status": "Closed"
     },
+    "661f77cbeaec9ebb": {
+      "kind": "closed",
+      "milepost": "393.6 \u2013 402.7",
+      "notes": "Weather closure",
+      "place": "NC Route 191 (Brevard Road) to Stoney Bald",
+      "ranges": [
+        [
+          393.6,
+          402.7
+        ]
+      ],
+      "status": "Closed"
+    },
     "86d8ca2ceeed5da8": {
       "kind": "restricted",
       "milepost": "342.1 \u2013 344.2",
@@ -107,6 +133,32 @@
         ]
       ],
       "status": "Ungated"
+    },
+    "96735c821d6e70a4": {
+      "kind": "closed",
+      "milepost": "375.7",
+      "notes": "Weather closure",
+      "place": "Ox Creek/Elk Mountain Access Road",
+      "ranges": [
+        [
+          375.7,
+          375.7
+        ]
+      ],
+      "status": "Closed"
+    },
+    "98f71424da0ddd44": {
+      "kind": "closed",
+      "milepost": "400.3",
+      "notes": "Weather closure",
+      "place": "USFS Road 5000 (Bent Creek Access Road)",
+      "ranges": [
+        [
+          400.3,
+          400.3
+        ]
+      ],
+      "status": "Closed"
     },
     "98ff594bebde7ab0": {
       "kind": "closed",
@@ -169,6 +221,45 @@
         [
           420.2,
           423.2
+        ]
+      ],
+      "status": "Closed"
+    },
+    "eb18f04659ae8b31": {
+      "kind": "closed",
+      "milepost": "375.7 \u2013 381.9",
+      "notes": "Weather closure",
+      "place": "Bull Gap (Elk Mountain/Ox Creek Road) to Folk Art Center",
+      "ranges": [
+        [
+          375.7,
+          381.9
+        ]
+      ],
+      "status": "Closed"
+    },
+    "ecdf899dfbd50bcd": {
+      "kind": "closed",
+      "milepost": "443 \u2013 455.7",
+      "notes": "Weather closure",
+      "place": "Balsam Gap (US Route 23/74) to Soco Gap (US Route 19)",
+      "ranges": [
+        [
+          443.0,
+          455.7
+        ]
+      ],
+      "status": "Closed"
+    },
+    "f045c7f369c7e58c": {
+      "kind": "closed",
+      "milepost": "377.4",
+      "notes": "Weather closure",
+      "place": "Craven Gap Access Road (Town Mountain Road)",
+      "ranges": [
+        [
+          377.4,
+          377.4
         ]
       ],
       "status": "Closed"
