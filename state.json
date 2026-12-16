@@ -1,5 +1,18 @@
 {
   "notices": {
+    "0053d89d6473d0ad": {
+      "kind": "closed",
+      "milepost": "402.7 \u2013 405.5",
+      "notes": "Weather Closure",
+      "place": "Stoney Bald to NC Highway 151 Access Road",
+      "ranges": [
+        [
+          402.7,
+          405.5
+        ]
+      ],
+      "status": "Closed"
+    },
     "0c85c414c91f446a": {
       "kind": "closed",
       "milepost": "405.5 \u2013 408.8",
